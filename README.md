@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ORBIT
 
 Global Intelligence Observatory.
@@ -41,3 +42,7 @@ algorithms and architecture behind every component.
 ## Status
 
 Early development — ORBIT v0.1.
+=======
+# orbit
+An interactive global intelligence observatory for monitoring, analysing and visualising Earth and space events.
+>>>>>>> addffa019a7771fb2e02dacc522d857131afbe2c
